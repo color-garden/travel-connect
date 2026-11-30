@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+Disallow: /Review_
+Sitemap: https://color-garden.github.io/travel-connect/sitemap.xml
