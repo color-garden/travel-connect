@@ -23,6 +23,7 @@
 ]}
 ]}
 </script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@1,500&family=Shippori+Mincho+B1:wght@600;700&display=swap" rel="stylesheet">
 <style>
 :root{--ink:#1d2430;--sub:#5b6676;--line:#e3e7ec;--bg:#fbfaf7;--card:#fff;--accent:#0f6f74;--soft:#eef6f6}
 *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:"Hiragino Sans","Yu Gothic UI",Meiryo,sans-serif;line-height:1.9}
@@ -45,11 +46,36 @@ ul.check{list-style:none;padding:0}ul.check li{padding-left:28px;position:relati
 .pr{display:block;background:var(--card);border:1px solid var(--line);border-radius:8px;padding:12px 14px;margin:10px 0;text-decoration:none;color:var(--ink)}
 main li,main td,main p{overflow-wrap:anywhere}
 .pr small{color:var(--sub)}footer{font-size:12px;color:var(--sub);padding:40px 18px 60px}
+
+/* 見た目をセーシェルの型にそろえる（2026-12-11） */
+body{background:#fbf8f3}
+h1{font-family:"Shippori Mincho B1","Yu Mincho","Hiragino Mincho ProN",serif;font-weight:700;letter-spacing:.03em;font-size:27px}
+h2{font-family:"Shippori Mincho B1","Yu Mincho","Hiragino Mincho ProN",serif;font-weight:700;border-top:none;padding-top:0;position:relative;padding-bottom:8px;border-bottom:1px solid #e4e0d8}
+h2:before{content:"";display:block;width:34px;height:3px;border-radius:2px;background:linear-gradient(90deg,#0f6f74,#c8705a);margin-bottom:12px}
+h3{font-family:"Shippori Mincho B1","Yu Mincho","Hiragino Mincho ProN",serif;font-weight:700;color:#0f5f64}
+.brand{font-family:"Cormorant Garamond",Georgia,serif;font-style:italic;font-size:24px;letter-spacing:.04em;color:#0f6f74;line-height:1.2;display:block}
+.brand small{font-family:"Hiragino Sans","Yu Gothic UI",Meiryo,sans-serif;font-style:normal;font-size:12px;color:#7a858f;letter-spacing:.08em;margin-left:6px}
+.hero{max-width:900px;margin:18px auto 6px}.hero img{border-radius:16px;box-shadow:0 10px 28px rgba(40,50,60,.14);aspect-ratio:16/9;object-fit:cover}
+.answer{border-radius:12px;box-shadow:0 4px 14px rgba(15,111,116,.08)}
+table{border-radius:10px;overflow:hidden;border-collapse:separate;border-spacing:0;border:1px solid var(--line)}th,td{border:none;border-bottom:1px solid var(--line)}tr:last-child td{border-bottom:none}th{background:#eaf3f3;color:#174a4e}
+.manga img{border-radius:14px;box-shadow:0 6px 18px rgba(40,50,60,.10)}
+.pr,.related a{border-radius:12px}
+/* プルメリアの花びらがゆっくり舞う（控えめに・2026-12-11） */
+.petals{position:fixed;inset:0;pointer-events:none;z-index:0;overflow:hidden}
+.petals i{position:absolute;top:-80px;width:40px;height:40px;opacity:.6;background:no-repeat center/contain;filter:drop-shadow(0 1px 2px rgba(120,40,70,.15));animation:petal linear infinite}
+.petals i:nth-child(1){left:3%;animation-duration:24s;animation-delay:-4s;background-image:url("img/hibiscus_v2_2.webp")}
+.petals i:nth-child(2){left:22%;animation-duration:29s;animation-delay:-15s;background-image:url("img/hibiscus_v2_6.webp");transform:scale(.8)}
+.petals i:nth-child(3){left:78%;animation-duration:26s;animation-delay:-9s;background-image:url("img/hibiscus_v2_4.webp")}
+.petals i:nth-child(4){left:94%;animation-duration:31s;animation-delay:-20s;background-image:url("img/hibiscus_v2_1.webp");transform:scale(.75)}
+@keyframes petal{0%{top:-80px;rotate:0deg;translate:0 0}25%{translate:30px 0;rotate:80deg}50%{translate:-20px 0;rotate:170deg}75%{translate:25px 0;rotate:260deg}100%{top:105vh;translate:-10px 0;rotate:360deg}}
+@media (prefers-reduced-motion:reduce){.petals{display:none}}
+header,main,footer,.hero{position:relative;z-index:1}
 </style>
 </head>
 <body>
+<div class="petals" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
 <header>
-<div class="site">COLOR GARDEN 旅の通信ガイド</div>
+<div class="site"><a href="index.html" style="color:inherit;text-decoration:none"><span class="brand">Travel Connect<small>COLOR GARDEN 旅の通信ガイド</small></span></a></div>
 <h1>ハワイ家族旅行、eSIMとWi-Fiどっちが安い？人数と日数で比べた答え</h1>
 <div class="date"><span class="prtag">PR</span>2026年11月30日時点の公式の料金で比べています</div>
 </header>
@@ -72,11 +98,11 @@ main li,main td,main p{overflow-wrap:anywhere}
 <p><strong>eSIM</strong>は、スマホの中に入れる「目に見えない SIM カード」です。カードを差し替えなくても、ネットで買ってスマホに読み込むだけで、ハワイの電波につながります。<strong>Wi-Fiレンタル</strong>は、手のひらサイズのルーターを1台借りて持ち歩き、家族のスマホをそこにつなぐ方法です。</p>
 <div class="manga">
 <img src="img/photo_esim_v1.webp" width="1200" height="675" loading="lazy" alt="ワイキキの遊歩道で、家族それぞれが自分のスマホで地図・写真・電話を使っているイメージ">
-<p class="note">eSIM：一人ひとりのスマホがそれぞれつながる（画像はAIで作ったイメージです）</p>
+<p class="note">eSIM：一人ひとりのスマホがそれぞれつながる</p>
 </div>
 <div class="manga">
 <img src="img/photo_wifi_v1.webp" width="1200" height="675" loading="lazy" alt="ハワイのカフェのテラスで、テーブルのWi-Fiルーター1台に家族のスマホとタブレットがつながっているイメージ">
-<p class="note">Wi-Fiレンタル：1台を家族みんなで分け合う（画像はAIで作ったイメージです）</p>
+<p class="note">Wi-Fiレンタル：1台を家族みんなで分け合う</p>
 </div>
 <div class="flow">
 <div class="col"><h3>eSIM の使い方</h3>

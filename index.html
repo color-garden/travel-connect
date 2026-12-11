@@ -6,18 +6,108 @@
 <title>COLOR GARDEN 旅の通信ガイド｜海外旅行のeSIMとWi-Fiの選び方</title>
 <meta name="description" content="海外旅行のスマホの通信（eSIM・Wi-Fiレンタル）を、行き先・人数・日数ごとに公式の料金で比べるガイドです。旅の映像をつくる COLOR GARDEN が運営しています。">
 <link rel="canonical" href="https://color-garden.github.io/travel-connect/">
-<style>body{margin:0;background:#fbfaf7;color:#1d2430;font-family:"Hiragino Sans","Yu Gothic UI",Meiryo,sans-serif;line-height:1.9}main{max-width:760px;margin:0 auto;padding:28px 18px 60px}h1{font-size:24px}a.card{display:block;background:#fff;border:1px solid #e3e7ec;border-radius:10px;padding:14px 16px;margin:12px 0;color:#1d2430;text-decoration:none}a.card small{color:#5b6676}footer{font-size:12px;color:#5b6676;margin-top:40px}</style>
+<meta property="og:type" content="website">
+<meta property="og:title" content="COLOR GARDEN 旅の通信ガイド">
+<meta property="og:image" content="https://color-garden.github.io/travel-connect/img/top_lanikai.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@1,500&family=Shippori+Mincho+B1:wght@600;700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#1f2d36;--sub:#5d6a74;--line:#e4e0d8;--bg:#fbf8f3;--card:#fff;--accent:#0f6f74;--coral:#c8705a}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:"Hiragino Sans","Yu Gothic UI",Meiryo,sans-serif;line-height:1.95}
+.wrap{max-width:1000px;margin:0 auto;padding:22px 18px 0}
+main{max-width:880px;margin:0 auto;padding:0 18px 60px}
+h1,h2{font-family:"Shippori Mincho B1","Yu Mincho","Hiragino Mincho ProN",serif;font-weight:700;letter-spacing:.03em}
+.brand{font-family:"Cormorant Garamond",Georgia,serif;font-style:italic;letter-spacing:.04em;line-height:1.2;display:block}
+
+/* ヒーロー（大きな写真に題名を重ねる） */
+.hero{position:relative;margin:0;border-radius:18px;overflow:hidden;box-shadow:0 10px 30px rgba(40,50,60,.14)}
+.hero img{width:100%;height:auto;display:block;aspect-ratio:16/9;object-fit:cover}
+.hero .cap{position:absolute;left:0;right:0;bottom:0;padding:90px 36px 30px;color:#fff;background:linear-gradient(to top,rgba(10,30,40,.72),rgba(10,30,40,.32) 55%,rgba(10,30,40,0))}
+.hero .brand{font-size:40px;color:#ffe9d6;text-shadow:0 2px 10px rgba(0,0,0,.35)}
+.hero h1{font-size:30px;margin:2px 0 6px;text-shadow:0 2px 10px rgba(0,0,0,.35)}
+.hero p{margin:0;font-size:15px;max-width:560px;text-shadow:0 1px 6px rgba(0,0,0,.4)}
+@media (max-width:620px){
+ .hero img{aspect-ratio:4/5}
+ .hero .cap{padding:70px 18px 18px}
+ .hero .brand{font-size:30px}.hero h1{font-size:23px}.hero p{font-size:13.5px}
+}
+
+.intro{color:var(--sub);margin:26px 2px 6px;font-size:15px}
+h2{font-size:22px;margin:40px 0 4px}
+.h2sub{color:var(--sub);font-size:13px;margin:0 0 16px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+@media (max-width:620px){.grid{grid-template-columns:1fr}}
+a.card{display:flex;flex-direction:column;background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;color:var(--ink);text-decoration:none;transition:box-shadow .2s,transform .2s}
+a.card:hover{box-shadow:0 8px 22px rgba(60,40,20,.14);transform:translateY(-2px)}
+a.card img{width:100%;height:auto;display:block;aspect-ratio:16/9;object-fit:cover}
+a.card .tag{display:inline-block;margin:12px 14px 0;font-size:11px;letter-spacing:.08em;color:var(--accent);border:1px solid #b9d6d6;border-radius:20px;padding:0 9px;align-self:flex-start}
+a.card .t{padding:6px 14px 4px;font-weight:bold;line-height:1.6}
+a.card .s{padding:0 14px 14px;font-size:12.5px;color:var(--sub);margin-top:auto}
+a.card.big{grid-column:1/-1}
+@media (min-width:621px){
+ a.card.big{flex-direction:row}
+ a.card.big img{width:58%;aspect-ratio:auto;min-height:280px}
+ a.card.big .body{display:flex;flex-direction:column;justify-content:center;padding:10px 8px}
+ a.card.big .t{font-size:19px;font-family:"Shippori Mincho B1","Yu Mincho","Hiragino Mincho ProN",serif}
+}
+a.card .body{display:flex;flex-direction:column;flex:1}
+@media (min-width:621px){a.card.big .s{margin-top:8px}a.card.big img{min-height:240px}}
+@media (max-width:620px){.hero img{object-position:42% 50%}}
+
+/* 締めの写真の帯 */
+.band{position:relative;margin:48px 0 0;border-radius:16px;overflow:hidden}
+.band img{width:100%;height:auto;display:block;aspect-ratio:21/9;object-fit:cover}
+.band div{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;color:#fff;background:rgba(10,30,40,.28);padding:0 16px}
+.band .brand{font-size:34px;color:#fff;text-shadow:0 2px 10px rgba(0,0,0,.4)}
+.band p{margin:4px 0 0;font-size:13.5px;text-shadow:0 1px 6px rgba(0,0,0,.45)}
+@media (max-width:620px){.band img{aspect-ratio:16/10}.band .brand{font-size:26px}}
+footer{font-size:12px;color:var(--sub);margin-top:36px}
+footer a{color:var(--sub)}
+
+/* プルメリアの花びらがゆっくり舞う（控えめに・2026-12-11） */
+.petals{position:fixed;inset:0;pointer-events:none;z-index:0;overflow:hidden}
+.petals i{position:absolute;top:-80px;width:44px;height:44px;opacity:.75;background:no-repeat center/contain;filter:drop-shadow(0 1px 2px rgba(120,40,70,.15));animation:petal linear infinite}
+.petals i:nth-child(1){left:5%;animation-duration:22s;animation-delay:-3s;background-image:url("img/hibiscus_v2_2.webp")}
+.petals i:nth-child(2){left:19%;animation-duration:27s;animation-delay:-14s;background-image:url("img/hibiscus_v2_6.webp");transform:scale(.8)}
+.petals i:nth-child(3){left:36%;animation-duration:24s;animation-delay:-8s;background-image:url("img/hibiscus_v2_1.webp");transform:scale(.7)}
+.petals i:nth-child(4){left:57%;animation-duration:29s;animation-delay:-19s;background-image:url("img/hibiscus_v2_4.webp")}
+.petals i:nth-child(5){left:73%;animation-duration:23s;animation-delay:-5s;background-image:url("img/hibiscus_v2_5.webp");transform:scale(.75)}
+.petals i:nth-child(6){left:90%;animation-duration:26s;animation-delay:-12s;background-image:url("img/hibiscus_v2_3.webp");transform:scale(.85)}
+@keyframes petal{0%{top:-80px;rotate:0deg;translate:0 0}25%{translate:35px 0;rotate:80deg}50%{translate:-20px 0;rotate:170deg}75%{translate:30px 0;rotate:260deg}100%{top:105vh;translate:-10px 0;rotate:360deg}}
+@media (prefers-reduced-motion:reduce){.petals{display:none}}
+.wrap,main,footer{position:relative;z-index:1}
+</style>
 </head>
 <body>
-<main>
+<div class="petals" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+<div class="wrap">
+<figure class="hero">
+<img src="img/top_lanikai.webp" width="1600" height="900" alt="夕日に染まるラニカイビーチと沖の2つの小島（ハワイ・オアフ島のイメージ）" fetchpriority="high">
+<div class="cap">
+<span class="brand">Travel Connect</span>
 <h1>COLOR GARDEN 旅の通信ガイド</h1>
 <p>海外旅行のスマホの通信を、行き先・人数・日数ごとに比べています。料金は各社の公式ページで確かめた日付つきです。</p>
-<a class="card" href="hawaii-family-esim-wifi.html"><strong>ハワイ家族旅行はeSIMとWi-Fiどっちが安い？4人・2人の料金で比較</strong><br><small>2026年12月1日</small></a>
-<a class="card" href="hawaii-wifi-iranai.html"><strong>ハワイでWi-Fiはいらない？いる人・いらない人の分け方と4つのつなぎ方</strong><br><small>2026年12月1日</small></a>
-<a class="card" href="hawaii-esim-settei-itsu.html"><strong>ハワイのeSIMはいつ設定する？出発前と到着後の2回でOK・iPhone/Androidの手順</strong><br><small>2026年12月1日</small></a>
-<a class="card" href="hawaii-umigame-kozure.html"><strong>ハワイで子連れのウミガメ・シュノーケルは何歳から？年齢・料金・持ち物・注意点</strong><br><small>2026年12月2日</small></a>
-<a class="card" href="honolulu-airport-waikiki-kozure.html"><strong>ホノルル空港からワイキキへ子連れでどう行く？貸切送迎・タクシー・バスを比べました</strong><br><small>2026年12月2日</small></a>
-<footer><a href="about.html">運営者について</a></footer>
+</div>
+</figure>
+</div>
+<main>
+<p class="intro">景色に見とれているあいだも、地図や家族との連絡はちゃんとつながっていてほしい。ハワイの旅の準備で迷いやすいことを、1ページに1つずつまとめました。</p>
+
+<h2>ハワイの旅の準備</h2>
+<p class="h2sub">eSIM・Wi-Fi・子連れの過ごし方と移動</p>
+<div class="grid">
+<a class="card big" href="hawaii-family-esim-wifi.html"><img src="img/photo_esim_v1.webp" width="1200" height="675" alt="ワイキキの遊歩道で、家族それぞれが自分のスマホを使っているイメージ" loading="lazy"><div class="body"><span class="tag">eSIM・Wi-Fi</span><div class="t">ハワイ家族旅行はeSIMとWi-Fiどっちが安い？4人・2人の料金で比較</div><div class="s">2026年12月1日</div></div></a>
+<a class="card" href="hawaii-wifi-iranai.html"><img src="img/photo_wifi_v1.webp" width="1200" height="675" alt="ハワイのカフェのテラスで、家族のスマホがWi-Fiにつながっているイメージ" loading="lazy"><div class="body"><span class="tag">Wi-Fi</span><div class="t">ハワイでWi-Fiはいらない？いる人・いらない人の分け方と4つのつなぎ方</div><div class="s">2026年12月1日</div></div></a>
+<a class="card" href="hawaii-esim-settei-itsu.html"><img src="img/photo_settei_v1.webp" width="1200" height="676" alt="出発前の夜、自宅でQRコードをスマホで読み込む家族のイメージ" loading="lazy"><div class="body"><span class="tag">eSIM</span><div class="t">ハワイのeSIMはいつ設定する？出発前と到着後の2回でOK・iPhone/Androidの手順</div><div class="s">2026年12月1日</div></div></a>
+<a class="card" href="hawaii-umigame-kozure.html"><img src="img/photo_umigame_v1.webp" width="1200" height="675" alt="ライフジャケットを着た家族が水面から離れてウミガメを見ているイメージ" loading="lazy"><div class="body"><span class="tag">子連れ・海</span><div class="t">ハワイで子連れのウミガメ・シュノーケルは何歳から？年齢・料金・持ち物・注意点</div><div class="s">2026年12月2日</div></div></a>
+<a class="card" href="honolulu-airport-waikiki-kozure.html"><img src="img/photo_airport_v1.webp" width="1200" height="675" alt="ホノルル空港で送迎の運転手が家族のスーツケースを車に積んでいるイメージ" loading="lazy"><div class="body"><span class="tag">子連れ・移動</span><div class="t">ホノルル空港からワイキキへ子連れでどう行く？貸切送迎・タクシー・バスを比べました</div><div class="s">2026年12月2日</div></div></a>
+</div>
+
+<figure class="band">
+<img src="img/top_waikiki.webp" width="1600" height="900" alt="ダイヤモンドヘッドとワイキキの海岸（ハワイ・オアフ島のイメージ）" loading="lazy">
+<div><span class="brand">Aloha, Hawaii</span></div>
+</figure>
+
+<footer>運営：COLOR GARDEN（旅の映像をつくっています）｜ <a href="about.html">運営者について</a></footer>
 </main>
 </body>
 </html>
